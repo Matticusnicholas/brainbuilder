@@ -1,0 +1,177 @@
+{
+  "_meta": {
+    "description": "CNS docking target panel. PDB IDs verified against RCSB. 'tractability' rates how reliable rigid AutoDock Vina docking is for each. First-ship panel = the EASY soluble enzymes + small sigma-1 + best-resolution GPCR pockets. Ligand-gated channels and neurotrophin PPIs are deferred (dock only to isolated domains).",
+    "search_box_note": "center/size are the docking search-box (Angstrom) seeded near each co-crystal ligand. Refine in prepare_receptors.py after inspecting the real structure."
+  },
+  "targets": [
+    {
+      "id": "ACHE",
+      "name": "Acetylcholinesterase",
+      "gene": "ACHE",
+      "role": "Hydrolyzes acetylcholine; inhibition raises synaptic ACh -> memory/attention. The prime nootropic target.",
+      "pdb": "4EY7",
+      "resolution": 2.35,
+      "reference_ligand": "donepezil",
+      "tractability": "easy",
+      "ship": true
+    },
+    {
+      "id": "BACE1",
+      "name": "Beta-secretase 1",
+      "gene": "BACE1",
+      "role": "Rate-limiting in amyloid-beta production; disease-modifying AD target.",
+      "pdb": "6EQM",
+      "resolution": 2.0,
+      "reference_ligand": "umibecestat (CNP520)",
+      "tractability": "easy",
+      "ship": true
+    },
+    {
+      "id": "MAOB",
+      "name": "Monoamine oxidase B",
+      "gene": "MAOB",
+      "role": "Degrades dopamine; MAO-B inhibition raises DA (selegiline).",
+      "pdb": "2V5Z",
+      "resolution": 1.6,
+      "reference_ligand": "safinamide",
+      "tractability": "easy",
+      "ship": true
+    },
+    {
+      "id": "MAOA",
+      "name": "Monoamine oxidase A",
+      "gene": "MAOA",
+      "role": "Degrades serotonin/NE/DA; MAOI interactions are a key safety flag.",
+      "pdb": "2Z5X",
+      "resolution": 2.2,
+      "reference_ligand": "harmine",
+      "tractability": "easy",
+      "ship": true
+    },
+    {
+      "id": "COMT",
+      "name": "Catechol-O-methyltransferase",
+      "gene": "COMT",
+      "role": "Methylates catecholamines; sets prefrontal dopamine (warrior/worrier).",
+      "pdb": "4PYL",
+      "resolution": 1.9,
+      "reference_ligand": "tolcapone (+ SAM + Mg2+)",
+      "tractability": "easy",
+      "ship": true
+    },
+    {
+      "id": "ADORA2A",
+      "name": "Adenosine A2A receptor",
+      "gene": "ADORA2A",
+      "role": "Caffeine's target; A2A antagonism = wakefulness/alertness.",
+      "pdb": "5IU4",
+      "resolution": 1.7,
+      "reference_ligand": "ZM241385",
+      "tractability": "medium",
+      "ship": true,
+      "prep_note": "strip BRIL fusion + crystallographic waters before docking"
+    },
+    {
+      "id": "GSK3B",
+      "name": "Glycogen synthase kinase 3 beta",
+      "gene": "GSK3B",
+      "role": "Tau phosphorylation; mood/neuroprotection (lithium's downstream target).",
+      "pdb": "5K5N",
+      "resolution": 2.3,
+      "reference_ligand": "PF-04802367",
+      "tractability": "easy",
+      "ship": true
+    },
+    {
+      "id": "SIRT1",
+      "name": "Sirtuin 1",
+      "gene": "SIRT1",
+      "role": "NAD+-deacetylase; longevity/neuroprotection (resveratrol target).",
+      "pdb": "4I5I",
+      "resolution": 3.0,
+      "reference_ligand": "EX527 analog (+ NAD+)",
+      "tractability": "easy",
+      "ship": true
+    },
+    {
+      "id": "SIGMAR1",
+      "name": "Sigma-1 receptor",
+      "gene": "SIGMAR1",
+      "role": "Chaperone modulating NMDA/BDNF; neuroprotection & memory.",
+      "pdb": "6DK1",
+      "resolution": 2.5,
+      "reference_ligand": "(+)-pentazocine",
+      "tractability": "easy",
+      "ship": true
+    },
+    {
+      "id": "KEAP1",
+      "name": "Keap1 (Nrf2 regulator)",
+      "gene": "KEAP1",
+      "role": "Master antioxidant-response switch; sulforaphane/curcumin activate Nrf2 via Keap1.",
+      "pdb": "1U6D",
+      "resolution": 1.85,
+      "reference_ligand": "dimethyl fumarate / PPI inhibitor",
+      "tractability": "medium",
+      "ship": true,
+      "prep_note": "shallow Kelch PPI pocket - dockable but flat"
+    },
+    {
+      "id": "SERT",
+      "name": "Serotonin transporter",
+      "gene": "SLC6A4",
+      "role": "Serotonin reuptake; mood/focus and the serotonin-syndrome safety node.",
+      "pdb": "5I6X",
+      "resolution": 3.15,
+      "reference_ligand": "paroxetine",
+      "tractability": "medium",
+      "ship": false
+    },
+    {
+      "id": "HTR2A",
+      "name": "Serotonin 5-HT2A receptor",
+      "gene": "HTR2A",
+      "role": "Cortical serotonergic modulation; cognition & plasticity.",
+      "pdb": "6A93",
+      "resolution": 3.0,
+      "reference_ligand": "risperidone",
+      "tractability": "medium",
+      "ship": false
+    },
+    {
+      "id": "GRIN2B",
+      "name": "NMDA receptor GluN2B (ATD allosteric pocket)",
+      "gene": "GRIN2B",
+      "role": "Coincidence detector for LTP / synaptic plasticity = learning & memory.",
+      "pdb": "3QEL",
+      "resolution": 2.74,
+      "reference_ligand": "ifenprodil",
+      "tractability": "hard",
+      "ship": false,
+      "prep_note": "dock only to ATD allosteric pocket; full pore is unreliable"
+    },
+    {
+      "id": "PDE4D",
+      "name": "Phosphodiesterase 4D",
+      "gene": "PDE4D",
+      "role": "cAMP degradation; PDE4 inhibition -> CREB/memory (rolipram).",
+      "pdb": "1OYN",
+      "resolution": 1.56,
+      "reference_ligand": "rolipram",
+      "tractability": "easy",
+      "ship": false
+    },
+    {
+      "id": "NTRK1",
+      "name": "TrkA kinase domain (NGF receptor)",
+      "gene": "NTRK1",
+      "role": "Neurotrophin signaling; cholinergic neuron survival (lion's mane axis).",
+      "pdb": "5JFV",
+      "resolution": 2.1,
+      "reference_ligand": "PF-series kinase inhibitor",
+      "tractability": "medium",
+      "ship": false,
+      "prep_note": "dock to kinase domain; the NGF-TrkA ectodomain PPI is hard"
+    }
+  ]
+}

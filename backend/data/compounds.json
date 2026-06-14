@@ -1,0 +1,2115 @@
+{
+  "_meta": {
+    "description": "Curated nootropic compound database. Built from a parallel deep-research sweep (6 agents) and qualified by the lead. SMILES/CIDs verified live against PubChem 2026-06-13. Evidence grades apply to HUMAN cognition specifically and are deliberately conservative. doses are typical study/supplement ranges, NOT medical advice.",
+    "evidence_grades": {
+      "A": "Consistent human RCTs / meta-analysis on cognitive endpoints",
+      "B": ">=1 credible human RCT with cognitive endpoint (single/mixed)",
+      "C": "Human cognitive data absent or surrogate-only; cognition shown in animal/in-vitro",
+      "D": "In-vitro/mechanistic/anecdotal only, or human evidence null"
+    },
+    "mechanism_tag_legend": "Tags drive the interaction engine. >=2 ingredients sharing a hazardous tag triggers a flag.",
+    "dockable_legend": "true = discrete small-molecule ligand suitable for rigid-receptor docking; false = mixture / bare ion / in-situ cofactor / large flexible lipid"
+  },
+  "compounds": [
+    {
+      "id": "caffeine",
+      "name": "Caffeine",
+      "category": "amino-cholinergic",
+      "bioactive": "1,3,7-trimethylxanthine",
+      "cid": 2519,
+      "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+      "mechanism": "Non-selective adenosine receptor antagonist (A2A mediates arousal, A1 secondary); downstream upregulation of dopaminergic/cholinergic transmission.",
+      "targets": [
+        "ADORA2A"
+      ],
+      "benefit": "Alertness, vigilance, reaction time, attention; offsets sleep-deprivation deficits.",
+      "dose": {
+        "min": 40,
+        "max": 200,
+        "typical": 100,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": 400,
+        "ul_efsa": 400,
+        "single_dose_max": 200,
+        "ld50": "rat ~192-367 mg/kg oral",
+        "unit": "mg/day",
+        "flags": [
+          "EFSA: <=400 mg/day chronic, <=200 mg single dose; pregnancy <=200 mg/day",
+          "arrhythmia/HTN/insomnia at excess"
+        ]
+      },
+      "mechanism_tags": [
+        "stimulant"
+      ],
+      "evidence_grade": "A",
+      "dockable": true,
+      "citations": [
+        "EFSA J 2015;13(5):4102 doi 10.2903/j.efsa.2015.4102",
+        "Peters, Regul Toxicol Pharmacol 2016 PMID 27461039"
+      ],
+      "summary": "The world's most popular stimulant — it blocks the brain's 'slow down' signal (adenosine) to make you feel alert and focused.",
+      "sources": "Coffee beans, tea leaves, cacao (chocolate), guarana, yerba mate."
+    },
+    {
+      "id": "l-theanine",
+      "name": "L-Theanine",
+      "category": "amino-cholinergic",
+      "bioactive": "gamma-glutamylethylamide",
+      "cid": 439378,
+      "smiles": "CCNC(=O)CC[C@@H](C(=O)O)N",
+      "mechanism": "Glutamate analogue; low-affinity modulation of NMDA/AMPA/kainate receptors, partial NMDA glycine-site agonism; raises GABA, dopamine, serotonin. Crosses BBB.",
+      "targets": [
+        "GRIN2B"
+      ],
+      "benefit": "Calm alertness, reduced anxiety/stress reactivity; attention (especially stacked with caffeine).",
+      "dose": {
+        "min": 100,
+        "max": 400,
+        "typical": 200,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rat >5000 mg/kg oral",
+        "noael": "rat 4000 mg/kg/day (90-day)",
+        "unit": "mg/day",
+        "flags": [
+          "very well tolerated",
+          "additive calming with sedatives"
+        ]
+      },
+      "mechanism_tags": [
+        "sedative-mild"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Haskell, Biol Psychol 2008;77:113-122",
+        "Hidese, Nutrients 2019;11:2362 PMID 31623400"
+      ],
+      "summary": "A calming amino acid that takes the jittery edge off caffeine while keeping you alert — the reason green tea feels focused, not frantic.",
+      "sources": "Green and black tea leaves; the mushroom Boletus badius."
+    },
+    {
+      "id": "l-tyrosine",
+      "name": "L-Tyrosine",
+      "category": "amino-cholinergic",
+      "bioactive": "L-tyrosine",
+      "cid": 6057,
+      "smiles": "C1=CC(=CC=C1C[C@@H](C(=O)O)N)O",
+      "mechanism": "Substrate for tyrosine hydroxylase (rate-limiting) -> L-DOPA -> dopamine -> norepinephrine. Replenishes catecholamines depleted by acute stress.",
+      "targets": [
+        "COMT",
+        "MAOB"
+      ],
+      "benefit": "Preserves working memory / cognitive flexibility under acute stress (cold, noise, sleep loss, multitasking). NOT beneficial at rest.",
+      "dose": {
+        "min": 2000,
+        "max": 12000,
+        "typical": 2000,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "noael": "rat ~600 mg/kg/day (M)",
+        "unit": "mg/day",
+        "flags": [
+          "MAOI -> hypertensive risk",
+          "competes with levodopa transport",
+          "thyroid precursor"
+        ]
+      },
+      "mechanism_tags": [
+        "catecholaminergic"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Jongkees, J Psychiatr Res 2015;70:50-57"
+      ],
+      "summary": "A building-block amino acid your body turns into dopamine and noradrenaline — the 'drive and focus' chemicals — especially useful under stress.",
+      "sources": "High-protein foods: cheese, soy, chicken, fish, eggs, nuts, beans."
+    },
+    {
+      "id": "alpha-gpc",
+      "name": "Alpha-GPC",
+      "category": "amino-cholinergic",
+      "bioactive": "L-alpha-glycerylphosphorylcholine",
+      "cid": 657272,
+      "smiles": "C[N+](C)(C)CCOP(=O)([O-])OC[C@@H](CO)O",
+      "mechanism": "Choline donor -> acetylcholine via choline acetyltransferase; substrate for phosphatidylcholine. High choline bioavailability, crosses BBB.",
+      "targets": [
+        "ACHE"
+      ],
+      "benefit": "Cholinergic support; cognition in dementia; possible acute power-output ergogenic.",
+      "dose": {
+        "min": 300,
+        "max": 1200,
+        "typical": 600,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": 3500,
+        "ul_efsa": null,
+        "unit": "mg/day choline-equiv",
+        "flags": [
+          "under choline UL context (3500 mg/day)",
+          "observational stroke-risk signal at high intake (not causal)",
+          "cholinergic excess if stacked"
+        ]
+      },
+      "mechanism_tags": [
+        "cholinergic"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "De Jesus Moreno, Clin Ther 2003 PMID 12637119"
+      ],
+      "summary": "A highly absorbable form of choline that feeds your brain's acetylcholine, the main 'memory and learning' messenger.",
+      "sources": "Naturally present in milk and organ meats; concentrated in supplements (often from soy/sunflower)."
+    },
+    {
+      "id": "citicoline",
+      "name": "Citicoline (CDP-choline)",
+      "category": "amino-cholinergic",
+      "bioactive": "cytidine diphosphate choline",
+      "cid": 13804,
+      "smiles": "C[N+](C)(C)CCOP(=O)([O-])OP(=O)(O)OC[C@@H]1[C@H]([C@H]([C@@H](O1)N2C=CC(=NC2=O)N)O)O",
+      "mechanism": "Splits to cytidine + choline -> acetylcholine (ChAT) + phosphatidylcholine via Kennedy pathway; supports dopaminergic tone.",
+      "targets": [
+        "ACHE"
+      ],
+      "benefit": "Attention, memory (incl. healthy adults, Cognizin trials).",
+      "dose": {
+        "min": 250,
+        "max": 1000,
+        "typical": 500,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": 3500,
+        "ul_efsa": null,
+        "unit": "mg/day choline-equiv",
+        "flags": [
+          "well tolerated to 12 months",
+          "rare insomnia/GI/hypotension"
+        ]
+      },
+      "mechanism_tags": [
+        "cholinergic"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "McGlade, Food Nutr Sci 2012 (Cognizin attention)"
+      ],
+      "summary": "A choline compound that supports both acetylcholine (memory) and the building of brain-cell membranes.",
+      "sources": "Made naturally in every cell; dietary choline comes from eggs, liver, soy."
+    },
+    {
+      "id": "creatine",
+      "name": "Creatine Monohydrate",
+      "category": "amino-cholinergic",
+      "bioactive": "creatine",
+      "cid": 586,
+      "smiles": "CN(CC(=O)O)C(=N)N",
+      "mechanism": "Phosphocreatine/creatine-kinase system buffers brain ATP under metabolic stress. Not a receptor ligand.",
+      "targets": [],
+      "benefit": "Memory (older adults, vegetarians) and cognition under sleep deprivation / acute stress.",
+      "dose": {
+        "min": 3000,
+        "max": 5000,
+        "typical": 5000,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "among most-studied supplements; safe long-term",
+          "monitor in renal disease"
+        ]
+      },
+      "mechanism_tags": [
+        "energetic"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Xu, Front Nutr 2024;11:1424972 PMID 39070254",
+        "Gordji-Nejad, Sci Rep 2024;14:4937"
+      ],
+      "summary": "The energy-buffer molecule athletes use for muscle — your brain uses it too, and it especially helps thinking when you're sleep-deprived.",
+      "sources": "Red meat and fish (herring, salmon, tuna); your body also makes it."
+    },
+    {
+      "id": "5-htp",
+      "name": "5-HTP",
+      "category": "amino-cholinergic",
+      "bioactive": "5-hydroxy-L-tryptophan",
+      "cid": 144,
+      "smiles": "C1=CC2=C(C=C1O)C(=CN2)C[C@@H](C(=O)O)N",
+      "mechanism": "Immediate serotonin precursor; decarboxylated by AADC to serotonin, bypassing TPH rate-limiting step; raises CNS 5-HT directly.",
+      "targets": [
+        "SERT",
+        "HTR2A"
+      ],
+      "benefit": "Mood, appetite, sleep; cognition indirect/weak.",
+      "dose": {
+        "min": 50,
+        "max": 300,
+        "typical": 100,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rat ~700 mg/kg (verify)",
+        "unit": "mg/day",
+        "flags": [
+          "SEROTONIN SYNDROME with SSRI/SNRI/MAOI/TCA/triptans/tramadol/SJW",
+          "GI/nausea common"
+        ]
+      },
+      "mechanism_tags": [
+        "serotonergic"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Birdsall, Altern Med Rev 1998",
+        "MSKCC 5-HTP monograph"
+      ],
+      "summary": "A direct precursor to serotonin, the mood and sleep chemical. Effective but interacts dangerously with antidepressants.",
+      "sources": "Extracted from the seeds of the African plant Griffonia simplicifolia."
+    },
+    {
+      "id": "sam-e",
+      "name": "SAM-e",
+      "category": "amino-cholinergic",
+      "bioactive": "S-adenosyl-L-methionine",
+      "cid": 34755,
+      "smiles": "C[S+](CC[C@@H](C(=O)[O-])N)C[C@@H]1[C@H]([C@H]([C@@H](O1)N2C=NC3=C(N=CN=C32)N)O)O",
+      "mechanism": "Universal methyl donor; methylation of catecholamines/phospholipids; supports monoamine synthesis/turnover; folate/B12 one-carbon cycle.",
+      "targets": [
+        "COMT"
+      ],
+      "benefit": "Depression (adjunct/monotherapy), some mood/cognition.",
+      "dose": {
+        "min": 400,
+        "max": 1600,
+        "typical": 800,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "serotonergic - serotonin syndrome case w/ clomipramine",
+          "can induce MANIA in bipolar",
+          "GI/insomnia/anxiety"
+        ]
+      },
+      "mechanism_tags": [
+        "serotonergic"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Papakostas, Am J Psychiatry 2010 PMID 20595412"
+      ],
+      "summary": "A molecule your body makes to 'methylate' (fine-tune) neurotransmitters; used for mood and joint health.",
+      "sources": "Produced naturally in the body from the amino acid methionine; not abundant in food."
+    },
+    {
+      "id": "acetyl-l-carnitine",
+      "name": "Acetyl-L-Carnitine (ALCAR)",
+      "category": "amino-cholinergic",
+      "bioactive": "acetyl-L-carnitine",
+      "cid": 7045767,
+      "smiles": "CC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C",
+      "mechanism": "Mitochondrial fatty-acid beta-oxidation (carnitine shuttle); acetyl donor for acetyl-CoA -> acetylcholine; neurotrophic. Crosses BBB.",
+      "targets": [
+        "ACHE"
+      ],
+      "benefit": "MCI/mild AD cognition; mood; fatigue.",
+      "dose": {
+        "min": 1500,
+        "max": 3000,
+        "typical": 2000,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "may lower thyroid action",
+          "possible warfarin potentiation"
+        ]
+      },
+      "mechanism_tags": [
+        "cholinergic",
+        "anticoagulant-mild"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Montgomery, Int Clin Psychopharmacol 2003 PMID 12598816"
+      ],
+      "summary": "An amino-acid derivative that shuttles fat into cells for energy and supports brain mitochondria and acetylcholine.",
+      "sources": "Red meat (especially lamb and beef), dairy; made naturally in the body."
+    },
+    {
+      "id": "l-tryptophan",
+      "name": "L-Tryptophan",
+      "category": "amino-cholinergic",
+      "bioactive": "L-tryptophan",
+      "cid": 6305,
+      "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N",
+      "mechanism": "Substrate of tryptophan hydroxylase (TPH2) -> 5-HTP -> serotonin; also kynurenine pathway.",
+      "targets": [
+        "SERT"
+      ],
+      "benefit": "Mood, sleep; cognition indirect.",
+      "dose": {
+        "min": 500,
+        "max": 5000,
+        "typical": 1000,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "SEROTONIN SYNDROME with serotonergics",
+          "historical EMS from contaminated batches",
+          "sedating"
+        ]
+      },
+      "mechanism_tags": [
+        "serotonergic"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Fernstrom, J Nutr 2016"
+      ],
+      "summary": "An essential amino acid from food that the body converts into serotonin and melatonin — the 'calm and sleepy' pathway.",
+      "sources": "Turkey, chicken, eggs, cheese, nuts, seeds, milk."
+    },
+    {
+      "id": "bacopa",
+      "name": "Bacopa monnieri",
+      "category": "herb",
+      "bioactive": "bacoside A3 (extract std. ~55% bacosides)",
+      "cid": 91827005,
+      "smiles": "CC(=CC1CC(C2C3CCC4C5(CCC(C(C5CCC4(C36CC2(O1)OC6)C)(C)C)OC7C(C(C(C(O7)CO)O)OC8C(C(C(C(C(O8)CO)O)O)O)O)OC9C(C(C(O9)CO)O)O)C)(C)O)C",
+      "mechanism": "AChE inhibition, choline acetyltransferase modulation, antioxidant (Nrf2), anti-amyloid; slow synaptic effects.",
+      "targets": [
+        "ACHE"
+      ],
+      "benefit": "Memory recall and attention; slow onset (8-12 weeks).",
+      "dose": {
+        "min": 300,
+        "max": 600,
+        "typical": 450,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rat no mortality at 5000 mg/kg",
+        "unit": "mg/day",
+        "flags": [
+          "inhibits CYP3A4/2C9/2C19/1A2",
+          "raises T4 (thyroid caution)",
+          "cholinergic GI effects"
+        ]
+      },
+      "mechanism_tags": [
+        "cholinergic",
+        "cyp-inhibitor"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Kongkeaw, J Ethnopharmacol 2014 PMID 24252493",
+        "Calabrese 2008 doi 10.1089/acm.2008.0018"
+      ],
+      "summary": "An Ayurvedic herb traditionally used to support memory — it works slowly over weeks, not as a quick hit.",
+      "sources": "The creeping marsh plant Bacopa monnieri (water hyssop / brahmi), used in India for centuries."
+    },
+    {
+      "id": "ginkgo",
+      "name": "Ginkgo biloba (ginkgolide B)",
+      "category": "herb",
+      "bioactive": "ginkgolide B (EGb761 standardized extract)",
+      "cid": 73581,
+      "smiles": "CC(C)(C)C1(CC2C3(C14C(C(=O)OC4OC3=O)O)CC(=O)O2)O",
+      "mechanism": "Platelet-activating-factor (PAF) receptor antagonism; bilobalide acts at GABA-A; cerebrovascular/antioxidant effects.",
+      "targets": [],
+      "benefit": "Cognition in dementia/cognitive impairment (240 mg). NOT effective for prevention in healthy people.",
+      "dose": {
+        "min": 120,
+        "max": 240,
+        "typical": 240,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "mouse ~7730 mg/kg oral",
+        "unit": "mg/day",
+        "flags": [
+          "BLEEDING risk with anticoagulants/antiplatelets",
+          "ginkgotoxin lowers seizure threshold (epilepsy caution)"
+        ]
+      },
+      "mechanism_tags": [
+        "anticoagulant"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Tan, J Alzheimers Dis 2015 PMID 25114079",
+        "Weinmann 2010 PMID 20236541"
+      ],
+      "summary": "One of the oldest tree species on Earth; its leaf extract supports blood flow and is used for memory in older adults.",
+      "sources": "Leaves of the Ginkgo biloba tree, a living fossil dating back ~270 million years."
+    },
+    {
+      "id": "rhodiola",
+      "name": "Rhodiola rosea (salidroside)",
+      "category": "herb",
+      "bioactive": "salidroside (SHR-5, 3% rosavins/1% salidroside)",
+      "cid": 159278,
+      "smiles": "C1=CC(=CC=C1CCOC2C(C(C(C(O2)CO)O)O)O)O",
+      "mechanism": "In-vitro MAO-A/B inhibition; BDNF/CREB; Hsp70 stress response.",
+      "targets": [
+        "MAOA",
+        "MAOB"
+      ],
+      "benefit": "Fatigue/stress (borderline B); cognition C, all trials high bias.",
+      "dose": {
+        "min": 200,
+        "max": 600,
+        "typical": 400,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "theoretical serotonergic/SSRI/MAOI interaction (MAO inhibition)"
+        ]
+      },
+      "mechanism_tags": [
+        "maoi-weak"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Ishaque, BMC CAM 2012 PMID 22643043"
+      ],
+      "summary": "An 'adaptogen' herb from cold mountain regions, traditionally used to fight fatigue and stress.",
+      "sources": "The root of Rhodiola rosea (golden root / Arctic root), from Arctic and alpine areas."
+    },
+    {
+      "id": "ashwagandha",
+      "name": "Ashwagandha (withaferin A)",
+      "category": "herb",
+      "bioactive": "withaferin A (KSM-66/Sensoril standardized)",
+      "cid": 265237,
+      "smiles": "CC1=C(C(=O)OC(C1)C(C)C2CCC3C2(CCC4C3CC5C6(C4(C(=O)C=CC6O)C)O5)C)CO",
+      "mechanism": "AChE inhibition, NF-kB inhibition, Nrf2/Keap1, Hsp90; GABAergic activity from other constituents.",
+      "targets": [
+        "ACHE",
+        "KEAP1"
+      ],
+      "benefit": "Stress/anxiety (B); cognition B/C.",
+      "dose": {
+        "min": 300,
+        "max": 600,
+        "typical": 500,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "idiosyncratic HEPATOTOXICITY (esp. leaf/withaferin-rich)",
+          "sedative/thyroid/immunosuppressant interactions",
+          "CONTRAINDICATED in pregnancy"
+        ]
+      },
+      "mechanism_tags": [
+        "sedative",
+        "hepatotoxic"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Choudhary, J Diet Suppl 2017 PMID 28471731",
+        "LiverTox NBK548536"
+      ],
+      "summary": "A calming Ayurvedic adaptogen widely used to lower stress and anxiety; its name means 'smell of horse' (for its root's strength).",
+      "sources": "Root of Withania somnifera (Indian ginseng / winter cherry)."
+    },
+    {
+      "id": "saffron",
+      "name": "Saffron (crocin)",
+      "category": "herb",
+      "bioactive": "crocin (affron/Satiereal, ~2% safranal/3% crocin)",
+      "cid": 5281233,
+      "smiles": "CC(=CC=CC=C(C)C=CC=C(C)C(=O)OC1C(C(C(C(O1)COC2C(C(C(C(O2)CO)O)O)O)O)O)O)C=CC=C(C)C(=O)OC3C(C(C(C(O3)COC4C(C(C(C(O4)CO)O)O)O)O)O)O",
+      "mechanism": "SERT, MAO-A/B, DAT modulation; NMDA/GABA-A; serotonergic and dopaminergic.",
+      "targets": [
+        "SERT",
+        "MAOA",
+        "MAOB"
+      ],
+      "benefit": "Depression (A, ~SSRI efficacy); cognition/AD (B).",
+      "dose": {
+        "min": 28,
+        "max": 30,
+        "typical": 30,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "extract ~20.7 g/kg oral",
+        "unit": "mg/day",
+        "flags": [
+          ">=5 g human-toxic, ~12-20 g lethal",
+          "abortifacient - CONTRAINDICATED in pregnancy",
+          "serotonergic"
+        ]
+      },
+      "mechanism_tags": [
+        "serotonergic",
+        "maoi-weak"
+      ],
+      "evidence_grade": "A",
+      "dockable": true,
+      "citations": [
+        "Shafiee, Nutr Rev 2025 PMID 38913392"
+      ],
+      "summary": "The world's most expensive spice — the same one in paella — with surprisingly strong evidence for mood, rivaling some antidepressants.",
+      "sources": "The hand-picked red stigmas of the Crocus sativus flower."
+    },
+    {
+      "id": "huperzine-a",
+      "name": "Huperzine A",
+      "category": "herb",
+      "bioactive": "huperzine A (Huperzia serrata)",
+      "cid": 854026,
+      "smiles": "CC=C1C2CC3=C(C1(CC(=C2)C)N)C=CC(=O)N3",
+      "mechanism": "Potent reversible acetylcholinesterase inhibitor; weak NMDA antagonism.",
+      "targets": [
+        "ACHE"
+      ],
+      "benefit": "AD cognition (C); healthy (D).",
+      "dose": {
+        "min": 0.05,
+        "max": 0.5,
+        "typical": 0.2,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rat ~4.6 mg/kg oral",
+        "unit": "mg/day",
+        "flags": [
+          "DOSE IN MICROGRAMS",
+          "cholinergic toxicity, BRADYCARDIA",
+          "DO NOT STACK with cholinesterase inhibitors/cholinergics",
+          "additive with beta-blockers"
+        ]
+      },
+      "mechanism_tags": [
+        "cholinergic"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Li, Cochrane 2008 PMID 18425924"
+      ],
+      "summary": "A potent natural compound that strongly blocks the enzyme breaking down acetylcholine. Powerful — dose in micrograms and don't stack with cholinergics.",
+      "sources": "Extracted from the Chinese club moss Huperzia serrata (firmoss)."
+    },
+    {
+      "id": "mucuna",
+      "name": "Mucuna pruriens (L-DOPA)",
+      "category": "herb",
+      "bioactive": "L-DOPA (levodopa, std ~15%)",
+      "cid": 6047,
+      "smiles": "C1=CC(=C(C=C1CC(C(=O)O)N)O)O",
+      "mechanism": "Dopamine precursor (AADC/DDC); DRD1/DRD2; substrate of MAO-B and COMT.",
+      "targets": [
+        "COMT",
+        "MAOB"
+      ],
+      "benefit": "Cognition D (PD motor ~B, out of scope).",
+      "dose": {
+        "min": 250,
+        "max": 1000,
+        "typical": 500,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rat ~2450 mg/kg (seed extract)",
+        "unit": "mg/day",
+        "flags": [
+          "IS levodopa - non-selective MAOI = HYPERTENSIVE CRISIS (absolute avoid)",
+          "additive with PD dopaminergics",
+          "antipsychotic interaction",
+          "avoid in pregnancy",
+          "label-vs-actual L-DOPA discrepancies"
+        ]
+      },
+      "mechanism_tags": [
+        "catecholaminergic",
+        "maoi-interacting"
+      ],
+      "evidence_grade": "D",
+      "dockable": true,
+      "citations": [
+        "Cilia, Neurology 2017 PMID 28679598"
+      ],
+      "summary": "A bean that's naturally rich in L-DOPA, the direct precursor to dopamine. Effectively a drug — interacts badly with MAOIs.",
+      "sources": "Seeds of the velvet bean, Mucuna pruriens, a tropical legume."
+    },
+    {
+      "id": "panax-ginseng",
+      "name": "Panax ginseng (ginsenoside Rg1)",
+      "category": "herb",
+      "bioactive": "ginsenoside Rg1 (G115, ~4% ginsenosides)",
+      "cid": 441923,
+      "smiles": "CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CC(C4C3(CCC(C4(C)C)O)C)OC5C(C(C(C(O5)CO)O)O)O)C)O)C)OC6C(C(C(C(O6)CO)O)O)O)C",
+      "mechanism": "AChE inhibition, BDNF-TrkB, Nrf2, NF-kB, NMDA modulation.",
+      "targets": [
+        "ACHE"
+      ],
+      "benefit": "Memory only (B); attention/executive not supported (hype).",
+      "dose": {
+        "min": 200,
+        "max": 400,
+        "typical": 200,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rat >5 g/kg oral (NTP)",
+        "unit": "mg/day",
+        "flags": [
+          "hypoglycemia (additive with antidiabetics)",
+          "warfarin interaction / bleeding"
+        ]
+      },
+      "mechanism_tags": [
+        "anticoagulant"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Zeng, Phytother Res 2024 PMID 39474788"
+      ],
+      "summary": "The classic energy-and-focus root of traditional Chinese medicine, used for memory and vitality.",
+      "sources": "The root of Panax ginseng (Asian/Korean ginseng)."
+    },
+    {
+      "id": "lions-mane",
+      "name": "Lion's Mane (erinacine A)",
+      "category": "fungi",
+      "bioactive": "erinacine A (mycelium; hericenones in fruiting body)",
+      "cid": 10410568,
+      "smiles": "CC(C)C1=C2C3=CC=C(CC(C3(CCC2(CC1)C)C)OC4C(C(C(CO4)O)O)O)C=O",
+      "mechanism": "BBB-penetrant cyathane diterpenoid; stimulates NGF biosynthesis, potentiates NGF/TrkA -> ERK1/2 neurite outgrowth; neuroprotective.",
+      "targets": [
+        "NTRK1"
+      ],
+      "benefit": "NGF induction/neurogenesis. Human cognition mixed: one positive MCI RCT, but acute fruiting-body studies largely null.",
+      "dose": {
+        "min": 1000,
+        "max": 3000,
+        "typical": 1050,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "NOT FOUND",
+        "unit": "mg/day",
+        "flags": [
+          "mycelium 350 mg x3/day well-tolerated 49 wk",
+          "DATA FLAG: PubChem CID 10410568 returns C25H36O6 vs published C25H36O5 - verify before docking"
+        ]
+      },
+      "mechanism_tags": [
+        "neurotrophic"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Mori, Phytother Res 2009;23:367 PMID 18844328",
+        "Tu PMID 28758954"
+      ],
+      "summary": "An edible gourmet mushroom that looks like a white pom-pom and uniquely stimulates Nerve Growth Factor, helping brain cells grow.",
+      "sources": "The Hericium erinaceus mushroom (lion's mane / yamabushitake), found on hardwood trees."
+    },
+    {
+      "id": "ergothioneine",
+      "name": "Ergothioneine",
+      "category": "fungi",
+      "bioactive": "ergothioneine",
+      "cid": 5351619,
+      "smiles": "C[N+](C)(C)C(CC1=CNC(=S)N1)C(=O)[O-]",
+      "mechanism": "Thione antioxidant; taken into cells/brain via OCTN1 transporter (SLC22A4); ROS/peroxynitrite scavenging; mitochondrial protection.",
+      "targets": [],
+      "benefit": "Cognitive reserve / slower decline (cohort data); 'longevity vitamin'.",
+      "dose": {
+        "min": 5,
+        "max": 30,
+        "typical": 25,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": 30,
+        "noael": "rat 800 mg/kg/day",
+        "unit": "mg/day",
+        "flags": [
+          "very low toxicity",
+          "no known drug interactions",
+          "EFSA novel-food ceiling 30 mg/day"
+        ]
+      },
+      "mechanism_tags": [
+        "antioxidant"
+      ],
+      "evidence_grade": "B",
+      "dockable": false,
+      "citations": [
+        "EFSA J 2016;14(11):4629",
+        "Wu et al. PMC9495818 (low-ET cohort)"
+      ],
+      "summary": "A powerful antioxidant nicknamed the 'longevity vitamin' that the body actively pulls into the brain; low levels track with faster aging.",
+      "sources": "Mushrooms (especially oyster, king oyster, shiitake), and foods grown in mushroom-rich soil."
+    },
+    {
+      "id": "cordycepin",
+      "name": "Cordyceps (cordycepin)",
+      "category": "fungi",
+      "bioactive": "cordycepin (3'-deoxyadenosine)",
+      "cid": 6303,
+      "smiles": "C1C(OC(C1O)N2C=NC3=C(N=CN=C32)N)CO",
+      "mechanism": "Adenosine analog: A1 receptor agonism modulating glutamatergic/GABAergic transmission; ERK/CREB activation; rapidly deaminated by adenosine deaminase.",
+      "targets": [
+        "ADORA2A"
+      ],
+      "benefit": "Neuroprotection, anti-fatigue, memory (preclinical only).",
+      "dose": {
+        "min": 1000,
+        "max": 3000,
+        "typical": 1000,
+        "unit": "mg extract"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "NOT FOUND (pure cordycepin)",
+        "unit": "mg/day",
+        "flags": [
+          "rapid ADA degradation",
+          "PK interaction with pentostatin (ADA inhibitor)"
+        ]
+      },
+      "mechanism_tags": [
+        "adenosinergic"
+      ],
+      "evidence_grade": "D",
+      "dockable": true,
+      "citations": [
+        "Cao, PMID 30978320",
+        "Cheng PMC11911103"
+      ],
+      "summary": "The active molecule in cordyceps, a fungus traditionally used for energy and stamina.",
+      "sources": "The Cordyceps militaris / sinensis fungus (famous for growing on insect larvae)."
+    },
+    {
+      "id": "curcumin",
+      "name": "Curcumin",
+      "category": "polyphenol",
+      "bioactive": "diferuloylmethane (with piperine/phytosome for bioavailability)",
+      "cid": 969516,
+      "smiles": "COC1=C(C=CC(=C1)C=CC(=O)CC(=O)C=CC2=CC(=C(C=C2)O)OC)O",
+      "mechanism": "NF-kB inhibition, Nrf2 activation, anti-amyloid (binds Abeta, reduces tau), BDNF upregulation, metal chelation. Multi-target.",
+      "targets": [
+        "KEAP1"
+      ],
+      "benefit": "Memory/attention in non-demented aging (bioavailable forms); meta-analyses mixed.",
+      "dose": {
+        "min": 80,
+        "max": 2000,
+        "typical": 500,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rodent >2 g/kg (non-lethal)",
+        "unit": "mg/day",
+        "flags": [
+          "inhibits CYP3A4/2C9/1A2, UGT, P-gp - real DDI risk",
+          "poor bioavailability without piperine/phytosome"
+        ]
+      },
+      "mechanism_tags": [
+        "cyp-inhibitor",
+        "anticoagulant-mild"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Small, Am J Geriatr Psychiatry 2018 PMID 29246725",
+        "Shoba 1998 PMID 9619120"
+      ],
+      "summary": "The bright-yellow pigment in curry spice — anti-inflammatory, but notoriously hard to absorb without black pepper.",
+      "sources": "Turmeric root (Curcuma longa), the spice that makes curry and mustard yellow."
+    },
+    {
+      "id": "resveratrol",
+      "name": "Resveratrol",
+      "category": "polyphenol",
+      "bioactive": "trans-3,5,4'-trihydroxystilbene",
+      "cid": 445154,
+      "smiles": "C1=CC(=CC=C1C=CC2=CC(=CC(=C2)O)O)O",
+      "mechanism": "SIRT1 activator, AMPK; improves cerebrovascular responsiveness/NO; anti-inflammatory.",
+      "targets": [
+        "SIRT1"
+      ],
+      "benefit": "Cerebral blood flow, memory, executive function (notably postmenopausal women).",
+      "dose": {
+        "min": 75,
+        "max": 500,
+        "typical": 150,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "inhibits CYP3A4/2C9/1A2 - DDI risk",
+          "poor bioavailability (heavy conjugation)"
+        ]
+      },
+      "mechanism_tags": [
+        "cyp-inhibitor"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Evans/Wong, Nutrients 2017 PMID 28067841"
+      ],
+      "summary": "The famous antioxidant behind the 'red wine is good for you' headlines — it activates longevity genes and supports brain blood flow.",
+      "sources": "Grape skins, red wine, peanuts, blueberries, and Japanese knotweed (the main supplement source)."
+    },
+    {
+      "id": "egcg",
+      "name": "EGCG (green tea)",
+      "category": "polyphenol",
+      "bioactive": "epigallocatechin-3-gallate",
+      "cid": 65064,
+      "smiles": "C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O",
+      "mechanism": "DYRK1A inhibitor, antioxidant, iron chelation, COMT inhibition.",
+      "targets": [
+        "COMT"
+      ],
+      "benefit": "Cognition/adaptive function in Down syndrome (B); general neuroprotection (C).",
+      "dose": {
+        "min": 9,
+        "max": 300,
+        "typical": 200,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": 800,
+        "unit": "mg/day",
+        "flags": [
+          "HEPATOTOXICITY at >=800 mg/day fasted (EFSA) - take with food",
+          "inhibits CYP3A4/2C8",
+          "reduces non-heme iron absorption"
+        ]
+      },
+      "mechanism_tags": [
+        "cyp-inhibitor",
+        "hepatotoxic"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "De la Torre, Lancet Neurol 2016 PMID 27302362"
+      ],
+      "summary": "The main antioxidant in green tea, studied for brain protection and notably for cognition in Down syndrome.",
+      "sources": "Green tea leaves (the most concentrated source); also white tea."
+    },
+    {
+      "id": "anthocyanins",
+      "name": "Anthocyanins (blueberry)",
+      "category": "polyphenol",
+      "bioactive": "cyanidin-3-O-glucoside (representative)",
+      "cid": 441667,
+      "smiles": "C1=CC(=C(C=C1C2=C(C=C3C(=CC(=CC3=[O+]2)O)O)OC4C(C(C(C(O4)CO)O)O)O)O)O",
+      "mechanism": "Antioxidant, anti-inflammatory, improved cerebral perfusion, BDNF; cross BBB modestly.",
+      "targets": [],
+      "benefit": "Memory, executive function, processing speed in aging/MCI. Best-supported flavonoid.",
+      "dose": {
+        "min": 500,
+        "max": 1000,
+        "typical": 500,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "food-derived, excellent safety"
+        ]
+      },
+      "mechanism_tags": [
+        "antioxidant"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "2025 meta-analysis PMC11775034 (14 RCTs)",
+        "Kent 2017 PMID 27730693"
+      ],
+      "summary": "The deep blue-purple pigments in berries — among the best-evidenced food compounds for memory and brain aging.",
+      "sources": "Blueberries, blackberries, bilberries, black currants, purple grapes, red cabbage."
+    },
+    {
+      "id": "sulforaphane",
+      "name": "Sulforaphane (broccoli)",
+      "category": "polyphenol",
+      "bioactive": "sulforaphane",
+      "cid": 5350,
+      "smiles": "CS(=O)CCCCN=C=S",
+      "mechanism": "Keap1/Nrf2 activator -> phase-II antioxidant genes; HDAC inhibition; anti-inflammatory.",
+      "targets": [
+        "KEAP1"
+      ],
+      "benefit": "Cognition in schizophrenia/autism (C/B niche); neuroprotection.",
+      "dose": {
+        "min": 25,
+        "max": 100,
+        "typical": 50,
+        "unit": "umol"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "umol/day",
+        "flags": [
+          "well tolerated; GI at high dose"
+        ]
+      },
+      "mechanism_tags": [
+        "antioxidant"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Singh 2014 PMID 25313065 (autism)"
+      ],
+      "summary": "A compound your body makes when you chew raw broccoli; a master switch for the brain's antioxidant defenses.",
+      "sources": "Broccoli (especially broccoli sprouts), kale, cabbage, Brussels sprouts."
+    },
+    {
+      "id": "berberine",
+      "name": "Berberine",
+      "category": "polyphenol",
+      "bioactive": "berberine",
+      "cid": 2353,
+      "smiles": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+      "mechanism": "AMPK activator, AChE/BuChE inhibition, MAO inhibition, reduces BACE1/APP, anti-neuroinflammatory.",
+      "targets": [
+        "ACHE",
+        "MAOB",
+        "BACE1"
+      ],
+      "benefit": "Metabolic-cognitive axis; AD (animal). Human cognition extrapolated.",
+      "dose": {
+        "min": 500,
+        "max": 1500,
+        "typical": 1000,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "MAJOR DDI: inhibits CYP3A4/2D6/2C9 + P-gp",
+          "additive hypoglycemia",
+          "CONTRAINDICATED in pregnancy/neonates (bilirubin displacement)",
+          "bioavailability <1%"
+        ]
+      },
+      "mechanism_tags": [
+        "cyp-inhibitor",
+        "maoi-weak"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Human DDI PMC4898966",
+        "AD animal meta PMC10800531"
+      ],
+      "summary": "A bright-yellow plant alkaloid best known for blood-sugar control (often compared to metformin), with emerging brain interest.",
+      "sources": "Roots and bark of barberry, goldenseal, Oregon grape, and tree turmeric."
+    },
+    {
+      "id": "honokiol",
+      "name": "Honokiol (magnolia)",
+      "category": "polyphenol",
+      "bioactive": "honokiol",
+      "cid": 72303,
+      "smiles": "C=CCC1=CC(=C(C=C1)O)C2=CC(=C(C=C2)O)CC=C",
+      "mechanism": "Positive allosteric modulator of GABA-A (synaptic + extrasynaptic; anxiolytic without sedation); anti-inflammatory, Nrf2.",
+      "targets": [],
+      "benefit": "Anxiolysis, stress, sleep; cognition (animal).",
+      "dose": {
+        "min": 100,
+        "max": 400,
+        "typical": 200,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "theoretical additive sedation with GABAergics"
+        ]
+      },
+      "mechanism_tags": [
+        "sedative"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Taferner, J Med Chem 2012 PMID 22445602"
+      ],
+      "summary": "A calming compound from magnolia bark that eases anxiety by gently tuning GABA — without the heavy sedation.",
+      "sources": "The bark and cones of magnolia trees (Magnolia officinalis), used in Chinese and Japanese medicine."
+    },
+    {
+      "id": "urolithin-a",
+      "name": "Urolithin A",
+      "category": "polyphenol",
+      "bioactive": "urolithin A (pomegranate gut metabolite)",
+      "cid": 5488186,
+      "smiles": "C1=CC2=C(C=C1O)C(=O)OC3=C2C=CC(=C3)O",
+      "mechanism": "Mitophagy inducer (PINK1/Parkin), mitochondrial biogenesis, anti-neuroinflammatory.",
+      "targets": [],
+      "benefit": "Mitochondrial/cellular health; cognition C (human RCTs are muscle/mito, AD-cognition is mouse).",
+      "dose": {
+        "min": 500,
+        "max": 1000,
+        "typical": 500,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "human-validated safe at 500-1000 mg/day"
+        ]
+      },
+      "mechanism_tags": [
+        "mitophagy"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Nat Metab 2019 PMID 31636461"
+      ],
+      "summary": "A compound your gut bacteria make from pomegranate; it triggers 'mitophagy' — cellular spring-cleaning of worn-out mitochondria.",
+      "sources": "Made by gut bacteria from ellagitannins in pomegranates, walnuts, and raspberries."
+    },
+    {
+      "id": "vitamin-b6",
+      "name": "Vitamin B6 (P5P)",
+      "category": "vitamin",
+      "bioactive": "pyridoxal-5'-phosphate (active) / pyridoxine (supplement)",
+      "cid": 1051,
+      "smiles": "CC1=NC=C(C(=C1O)C=O)COP(=O)(O)O",
+      "mechanism": "Cofactor for AADC (5-HTP->serotonin, L-DOPA->dopamine), GAD (->GABA), homocysteine metabolism.",
+      "targets": [],
+      "benefit": "Fixes deficiency; lowers homocysteine (with B9/B12). Enhancement weak.",
+      "dose": {
+        "min": 1.3,
+        "max": 50,
+        "typical": 25,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": 100,
+        "ul_efsa": 12,
+        "ld50": "rat ~4 g/kg oral",
+        "unit": "mg/day",
+        "flags": [
+          "SENSORY PERIPHERAL NEUROPATHY above UL (chronic high pyridoxine)",
+          "EFSA UL 12 mg << US 100 mg - default to EFSA"
+        ]
+      },
+      "mechanism_tags": [
+        "cofactor"
+      ],
+      "evidence_grade": "C",
+      "dockable": false,
+      "citations": [
+        "NIH ODS Vitamin B6 2023",
+        "EFSA J 2023;21(5):8006 (UL 12 mg)"
+      ],
+      "summary": "An essential vitamin and the cofactor that lets your brain build serotonin, dopamine and GABA. Safe at normal doses; nerve damage if chronically overdone.",
+      "sources": "Poultry, fish, potatoes, chickpeas, bananas, fortified cereals."
+    },
+    {
+      "id": "vitamin-b12",
+      "name": "Vitamin B12 (methylcobalamin)",
+      "category": "vitamin",
+      "bioactive": "methylcobalamin",
+      "cid": 6436232,
+      "smiles": null,
+      "mechanism": "Cofactor for methionine synthase (methylation/SAMe) and methylmalonyl-CoA mutase (myelin). Deficiency -> demyelination.",
+      "targets": [],
+      "benefit": "Fixes deficiency (neuropathy, cognitive impairment, anemia). Enhancement in replete: not supported.",
+      "dose": {
+        "min": 2.4,
+        "max": 1000,
+        "typical": 500,
+        "unit": "ug"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "ug/day",
+        "flags": [
+          "no established toxicity",
+          "cobalt-corrin macrocycle - NOT a docking ligand"
+        ]
+      },
+      "mechanism_tags": [
+        "cofactor"
+      ],
+      "evidence_grade": "A",
+      "dockable": false,
+      "citations": [
+        "NIH ODS Vitamin B12 2024"
+      ],
+      "summary": "An essential vitamin critical for nerve insulation (myelin); deficiency causes real cognitive problems, common in vegans and older adults.",
+      "sources": "Animal foods only: meat, fish, eggs, dairy; fortified foods and supplements for plant-based diets."
+    },
+    {
+      "id": "vitamin-d3",
+      "name": "Vitamin D3 (cholecalciferol)",
+      "category": "vitamin",
+      "bioactive": "cholecalciferol (active: calcitriol, CID 5280453)",
+      "cid": 5280795,
+      "smiles": "C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CCC/C2=C\\C=C/3\\C[C@H](CCC3=C)O)C",
+      "mechanism": "Precursor -> calcitriol binds vitamin D receptor (VDR), nuclear TF in brain; regulates neurotrophins (NGF/GDNF), neuroinflammation, calcium.",
+      "targets": [],
+      "benefit": "Fixes deficiency; cognition/mood enhancement weak (large RCTs mostly null).",
+      "dose": {
+        "min": 600,
+        "max": 4000,
+        "typical": 2000,
+        "unit": "IU"
+      },
+      "safety": {
+        "ul_us": 4000,
+        "ul_efsa": 4000,
+        "unit": "IU/day",
+        "flags": [
+          "HYPERCALCEMIA, nephrocalcinosis at chronic >10000 IU/day",
+          "UL 100 ug (4000 IU) both bodies"
+        ]
+      },
+      "mechanism_tags": [
+        "hormone"
+      ],
+      "evidence_grade": "C",
+      "dockable": false,
+      "citations": [
+        "NIH ODS Vitamin D 2024",
+        "EFSA J 2023;21(8):8145"
+      ],
+      "summary": "The 'sunshine vitamin' and a hormone with receptors throughout the brain; deficiency is widespread and linked to mood and cognition.",
+      "sources": "Made in skin from sunlight; oily fish, egg yolks, fortified milk."
+    },
+    {
+      "id": "omega-3-dha",
+      "name": "Omega-3 (DHA/EPA)",
+      "category": "vitamin",
+      "bioactive": "DHA (all-cis, CID 445580) + EPA (all-cis, CID 446284)",
+      "cid": 445580,
+      "smiles": "CC/C=C\\C/C=C\\C/C=C\\C/C=C\\C/C=C\\C/C=C\\CCC(=O)O",
+      "mechanism": "DHA is a major neuronal membrane phospholipid; precursor of neuroprotectin D1/resolvins; PPAR/GPR120 ligand; modulates BDNF/synaptogenesis. EPA more anti-inflammatory/mood.",
+      "targets": [],
+      "benefit": "Depression (EPA-predominant, B); cognition prevention mixed/null in replete.",
+      "dose": {
+        "min": 250,
+        "max": 2000,
+        "typical": 1000,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": 5000,
+        "unit": "mg/day",
+        "flags": [
+          "EFSA: up to 5 g/day tolerable",
+          "theoretical bleeding at high dose",
+          "use all-cis isomer (NOT all-trans CID 5282847)"
+        ]
+      },
+      "mechanism_tags": [
+        "anticoagulant-mild"
+      ],
+      "evidence_grade": "B",
+      "dockable": false,
+      "citations": [
+        "NIH ODS Omega-3 2023",
+        "EFSA J 2012;10(7):2815"
+      ],
+      "summary": "The essential fish-oil fats; DHA is a literal structural building block of your brain and synapses, EPA helps mood.",
+      "sources": "Oily fish (salmon, sardines, mackerel), fish oil, algae oil (vegan)."
+    },
+    {
+      "id": "magnesium-l-threonate",
+      "name": "Magnesium L-Threonate (Magtein)",
+      "category": "mineral",
+      "bioactive": "Mg2+ (carrier: L-threonic acid)",
+      "cid": 45489777,
+      "smiles": null,
+      "mechanism": "Mg2+ voltage-dependent block of NMDA receptor channel -> modulates glutamatergic plasticity; cofactor for >300 ATP enzymes. L-threonate claimed to raise brain/CSF Mg2+.",
+      "targets": [],
+      "benefit": "Fixes deficiency; L-threonate claims synaptic-density/memory enhancement (rodent strong, human C/D).",
+      "dose": {
+        "min": 1500,
+        "max": 2000,
+        "typical": 2000,
+        "unit": "mg salt (~145 mg elemental Mg)"
+      },
+      "safety": {
+        "ul_us": 350,
+        "ul_efsa": 250,
+        "unit": "mg/day elemental (supplemental)",
+        "flags": [
+          "diarrhea first; hypermagnesemia in renal impairment",
+          "Mg2+ is a bare ion - NOT a docking ligand"
+        ]
+      },
+      "mechanism_tags": [
+        "nmda-modulator"
+      ],
+      "evidence_grade": "C",
+      "dockable": false,
+      "citations": [
+        "Slutsky, Neuron 2010 PMID 20152124",
+        "NIH ODS Magnesium 2022"
+      ],
+      "summary": "A special magnesium form designed to reach the brain, where magnesium calms over-excited NMDA receptors and supports synapses.",
+      "sources": "Magnesium itself: leafy greens, nuts, seeds, whole grains, dark chocolate. The threonate form is made for absorption."
+    },
+    {
+      "id": "zinc",
+      "name": "Zinc (bisglycinate)",
+      "category": "mineral",
+      "bioactive": "Zn2+",
+      "cid": 84818,
+      "smiles": null,
+      "mechanism": "Structural/catalytic cofactor in >300 metalloenzymes & zinc-finger TFs; synaptic vesicular Zn2+ (ZnT3) modulates NMDA and GABA-A receptors.",
+      "targets": [],
+      "benefit": "Fixes deficiency (impaired cognition). Enhancement unproven.",
+      "dose": {
+        "min": 8,
+        "max": 30,
+        "typical": 15,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": 40,
+        "ul_efsa": 25,
+        "unit": "mg/day elemental",
+        "flags": [
+          "chronic excess -> COPPER DEFICIENCY (myelopathy, anemia) - monitor Zn:Cu",
+          "EFSA UL 25 mg < US 40 mg"
+        ]
+      },
+      "mechanism_tags": [
+        "mineral"
+      ],
+      "evidence_grade": "C",
+      "dockable": false,
+      "citations": [
+        "NIH ODS Zinc 2022"
+      ],
+      "summary": "An essential mineral packed into brain synapses; deficiency impairs cognition, but too much causes copper deficiency.",
+      "sources": "Oysters (by far the richest), red meat, pumpkin seeds, beans, nuts."
+    },
+    {
+      "id": "lithium-orotate",
+      "name": "Lithium Orotate (low-dose)",
+      "category": "mineral",
+      "bioactive": "Li+ (carrier: orotic acid)",
+      "cid": 23686432,
+      "smiles": null,
+      "mechanism": "Inhibits GSK-3beta and inositol monophosphatase; modulates Wnt/beta-catenin, BDNF, neuroprotection/autophagy.",
+      "targets": [
+        "GSK3B"
+      ],
+      "benefit": "Pharmacologic Li = mood stabilization (A). Low-dose neuroprotection/enhancement = epidemiologic hypothesis (C/D).",
+      "dose": {
+        "min": 1,
+        "max": 5,
+        "typical": 5,
+        "unit": "mg elemental Li"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "NO nutrient UL - treat as a drug",
+          "NARROW therapeutic window: nephrotoxicity, thyroid suppression, teratogen",
+          "interactions: NSAIDs/ACE-i/diuretics raise Li",
+          "Li+ is a bare ion - NOT a docking ligand"
+        ]
+      },
+      "mechanism_tags": [
+        "narrow-ti",
+        "mood"
+      ],
+      "evidence_grade": "C",
+      "dockable": false,
+      "citations": [
+        "Mauer, Int J Bipolar Disord 2014"
+      ],
+      "summary": "A trace dose of lithium — the same element in mood meds, far lower — studied for neuroprotection. Narrow safety margin; treat seriously.",
+      "sources": "Lithium is a natural trace element in some mineral spring water and soil; orotate is a delivery salt."
+    },
+    {
+      "id": "phosphatidylserine",
+      "name": "Phosphatidylserine",
+      "category": "vitamin",
+      "bioactive": "DOPS (representative diacyl species); soy/sunflower-derived",
+      "cid": 6438639,
+      "smiles": null,
+      "mechanism": "Major inner-leaflet membrane phospholipid; activates protein kinase C; supports membrane fluidity, acetylcholine release, NGF.",
+      "targets": [],
+      "benefit": "Age-related memory (older bovine data stronger, plant-source weaker). Modest.",
+      "dose": {
+        "min": 100,
+        "max": 300,
+        "typical": 300,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "well tolerated; use soy/sunflower (not bovine - BSE)",
+          "phospholipid - NOT a rigid-docking ligand"
+        ]
+      },
+      "mechanism_tags": [
+        "membrane"
+      ],
+      "evidence_grade": "C",
+      "dockable": false,
+      "citations": [
+        "Glade & Smith, Nutrition 2015"
+      ],
+      "summary": "A fat that makes up your brain-cell membranes; supplementing supports memory in aging and blunts stress cortisol.",
+      "sources": "Once made from cow brain, now from soy and sunflower lecithin; small amounts in organ meats and fish."
+    },
+    {
+      "id": "selenium",
+      "name": "Selenium (selenomethionine)",
+      "category": "mineral",
+      "bioactive": "L-selenomethionine",
+      "cid": 15103,
+      "smiles": "C[Se]CC[C@@H](C(=O)O)N",
+      "mechanism": "Incorporated as selenocysteine into glutathione peroxidases (GPX1-4) and thioredoxin reductases; iodothyronine deiodinases.",
+      "targets": [],
+      "benefit": "Fixes deficiency (rare). Enhancement null or harmful.",
+      "dose": {
+        "min": 55,
+        "max": 200,
+        "typical": 100,
+        "unit": "ug"
+      },
+      "safety": {
+        "ul_us": 400,
+        "ul_efsa": 255,
+        "unit": "ug/day",
+        "flags": [
+          "NARROW margin; SELENOSIS above UL (hair/nail loss, neuropathy)",
+          "EFSA UL 255 ug < US 400 ug"
+        ]
+      },
+      "mechanism_tags": [
+        "narrow-ti",
+        "mineral"
+      ],
+      "evidence_grade": "C",
+      "dockable": false,
+      "citations": [
+        "NIH ODS Selenium 2023",
+        "EFSA J 2023;21(1):7704"
+      ],
+      "summary": "An essential trace mineral that powers key antioxidant enzymes; you only need a tiny amount and too much is toxic.",
+      "sources": "Brazil nuts (extremely rich — 1-2 covers a day), seafood, eggs, whole grains."
+    },
+    {
+      "id": "taurine",
+      "name": "Taurine",
+      "category": "amino-cholinergic",
+      "bioactive": "2-aminoethanesulfonic acid",
+      "cid": 1123,
+      "smiles": "C(CS(=O)(=O)O)N",
+      "mechanism": "Agonist at glycine receptors (potent) and GABA-A (weaker); osmoregulation, Ca2+ modulation, antioxidant. Inhibitory/calming tone.",
+      "targets": [],
+      "benefit": "Neuroprotection, anti-stress; human cognition data thin.",
+      "dose": {
+        "min": 500,
+        "max": 2000,
+        "typical": 1000,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rat >5 g/kg oral",
+        "unit": "mg/day",
+        "flags": [
+          "well tolerated; observed-safe ~3 g/day"
+        ]
+      },
+      "mechanism_tags": [
+        "sedative-mild"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Shao & Hathcock, Regul Toxicol Pharmacol 2008"
+      ],
+      "summary": "A calming amino acid abundant in the brain and heart (yes, the one in energy drinks) with antioxidant and inhibitory effects.",
+      "sources": "Meat, fish, shellfish; your body also makes it. (Not actually from bulls.)"
+    },
+    {
+      "id": "glycine",
+      "name": "Glycine",
+      "category": "amino-cholinergic",
+      "bioactive": "glycine",
+      "cid": 750,
+      "smiles": "C(C(=O)O)N",
+      "mechanism": "Inhibitory glycine-receptor agonist AND obligatory co-agonist at the NMDA-receptor glycine site (GluN1) in forebrain. Thermoregulatory (sleep onset).",
+      "targets": [
+        "GRIN2B"
+      ],
+      "benefit": "Sleep quality -> next-day alertness; NMDA co-agonism explored in cognition.",
+      "dose": {
+        "min": 3000,
+        "max": 5000,
+        "typical": 3000,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rat ~7930 mg/kg oral",
+        "unit": "mg/day",
+        "flags": [
+          "very safe",
+          "caution: may reduce clozapine efficacy"
+        ]
+      },
+      "mechanism_tags": [],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Inagawa 2006; Yamadera, Sleep Biol Rhythms 2007"
+      ],
+      "summary": "The simplest amino acid; it's both a calming neurotransmitter and a required 'co-pilot' for the brain's NMDA learning receptors. Taken before bed it improves sleep.",
+      "sources": "Gelatin, bone broth, collagen, meat, fish."
+    },
+    {
+      "id": "nac",
+      "name": "NAC (N-Acetylcysteine)",
+      "category": "amino-cholinergic",
+      "bioactive": "N-acetyl-L-cysteine",
+      "cid": 12035,
+      "smiles": "CC(=O)N[C@@H](CS)C(=O)O",
+      "mechanism": "Cysteine donor -> glutathione; modulates cystine-glutamate antiporter (system xc-) -> mGluR2/3 feedback; raises GLT-1.",
+      "targets": [],
+      "benefit": "Psychiatric adjunct (OCD, addiction); not a classic focus agent.",
+      "dose": {
+        "min": 600,
+        "max": 2400,
+        "typical": 1200,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "potentiates nitrates -> hypotension",
+          "theoretical antiplatelet/bleeding additivity"
+        ]
+      },
+      "mechanism_tags": [
+        "anticoagulant-mild"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Berk, Biol Psychiatry 2008"
+      ],
+      "summary": "A supplement form of the amino acid cysteine that restocks glutathione, the body's master antioxidant; used in psychiatry and as an ER antidote.",
+      "sources": "Made from the amino acid cysteine, found in high-protein foods; NAC itself is synthesized."
+    },
+    {
+      "id": "inositol",
+      "name": "Myo-Inositol",
+      "category": "amino-cholinergic",
+      "bioactive": "myo-inositol",
+      "cid": 892,
+      "smiles": "O[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@H](O)[C@@H]1O",
+      "mechanism": "Precursor of phosphatidylinositol/PIP2 -> IP3/DAG second messengers downstream of Gq-coupled 5-HT2 and M1/M3 receptors.",
+      "targets": [],
+      "benefit": "Anxiety/panic/OCD (psychiatry); little direct focus/working-memory evidence.",
+      "dose": {
+        "min": 12000,
+        "max": 18000,
+        "typical": 14000,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "very safe; mild GI at high dose"
+        ]
+      },
+      "mechanism_tags": [],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Mukai, J Clin Psychopharmacol 2014"
+      ],
+      "summary": "A sugar-like molecule (once called vitamin B8) that relays signals inside brain cells; used for anxiety and mood.",
+      "sources": "Fruits, beans, grains, nuts; especially cantaloupe and citrus."
+    },
+    {
+      "id": "pqq",
+      "name": "PQQ (Pyrroloquinoline quinone)",
+      "category": "amino-cholinergic",
+      "bioactive": "pyrroloquinoline quinone",
+      "cid": 1024,
+      "smiles": "C1=C(C2=C(C(=O)C(=O)C3=C2NC(=C3)C(=O)O)N=C1C(=O)O)C(=O)O",
+      "mechanism": "Redox cofactor/antioxidant; stimulates mitochondrial biogenesis (PGC-1a, NRF-1, CREB); NGF modulation.",
+      "targets": [],
+      "benefit": "Mitochondrial energy, cognition - small human signals.",
+      "dose": {
+        "min": 10,
+        "max": 20,
+        "typical": 20,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "NOT FOUND (human)",
+        "unit": "mg/day",
+        "flags": [
+          "well tolerated short-term; high animal doses showed renal effects"
+        ]
+      },
+      "mechanism_tags": [
+        "antioxidant"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Itoh, Adv Exp Med Biol 2016"
+      ],
+      "summary": "A vitamin-like antioxidant that encourages cells to grow brand-new mitochondria — their power plants.",
+      "sources": "Fermented soy (natto), parsley, green peppers, kiwi, green tea; trace amounts everywhere."
+    },
+    {
+      "id": "uridine",
+      "name": "Uridine Monophosphate",
+      "category": "amino-cholinergic",
+      "bioactive": "uridine 5'-monophosphate",
+      "cid": 6030,
+      "smiles": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O",
+      "mechanism": "-> uridine -> CTP -> CDP-choline (Kennedy pathway) -> phosphatidylcholine; activates P2Y receptors; synaptogenesis. Synergistic with DHA + choline.",
+      "targets": [],
+      "benefit": "Membrane/synapse support, memory - mostly the Souvenaid combo; standalone human data thin.",
+      "dose": {
+        "min": 150,
+        "max": 500,
+        "typical": 300,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "generally well tolerated"
+        ]
+      },
+      "mechanism_tags": [],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Wurtman, Brain Res 2006"
+      ],
+      "summary": "A building block of RNA that helps construct brain-cell membranes; pairs synergistically with DHA and choline.",
+      "sources": "Beer (a notable source), organ meats, fish, broccoli; sugar beets industrially."
+    },
+    {
+      "id": "quercetin",
+      "name": "Quercetin",
+      "category": "polyphenol",
+      "bioactive": "quercetin",
+      "cid": 5280343,
+      "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+      "mechanism": "Senolytic (Bcl-xL inhibition), Nrf2, MAO inhibition, anti-inflammatory; sirtuin modulation.",
+      "targets": [
+        "MAOA",
+        "MAOB"
+      ],
+      "benefit": "Senescent-cell clearance for cognitive aging; antioxidant. Human cognition data weak.",
+      "dose": {
+        "min": 500,
+        "max": 1000,
+        "typical": 500,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "potent CYP3A4 and P-gp inhibitor - DDI risk",
+          "poor bioavailability"
+        ]
+      },
+      "mechanism_tags": [
+        "cyp-inhibitor",
+        "maoi-weak"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "SToMP-AD pilot PMID 39958859"
+      ],
+      "summary": "A common plant pigment and antioxidant that helps clear out aged 'zombie' cells (senolytic).",
+      "sources": "Onions (especially red), apples, capers, kale, berries, green tea."
+    },
+    {
+      "id": "pterostilbene",
+      "name": "Pterostilbene",
+      "category": "polyphenol",
+      "bioactive": "3,5-dimethoxy-resveratrol",
+      "cid": 5281727,
+      "smiles": "COC1=CC(=CC(=C1)C=CC2=CC=C(C=C2)O)OC",
+      "mechanism": "PPAR-alpha, SIRT1, Nrf2; better BBB penetration & metabolic stability than resveratrol.",
+      "targets": [
+        "SIRT1"
+      ],
+      "benefit": "Memory, mood/calming, anti-AD (animal). No dedicated human cognitive RCT.",
+      "dose": {
+        "min": 50,
+        "max": 250,
+        "typical": 100,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "LDL elevation at high dose with resveratrol combo"
+        ]
+      },
+      "mechanism_tags": [],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Mol Neurobiol PMC9047953"
+      ],
+      "summary": "A close cousin of resveratrol from blueberries that the body absorbs much better and that crosses into the brain more easily.",
+      "sources": "Blueberries and grapes; the heartwood of certain trees."
+    },
+    {
+      "id": "fisetin",
+      "name": "Fisetin",
+      "category": "polyphenol",
+      "bioactive": "fisetin",
+      "cid": 5281614,
+      "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(O2)C=C(C=C3)O)O)O)O",
+      "mechanism": "Senolytic, Nrf2, raises glutathione, SIRT1, pro-autophagy; inhibits 5-LOX.",
+      "targets": [
+        "SIRT1"
+      ],
+      "benefit": "Senescent-cell clearance, memory in aged/AD animals. No completed human cognitive endpoint.",
+      "dose": {
+        "min": 100,
+        "max": 500,
+        "typical": 100,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "very low animal toxicity; poor bioavailability"
+        ]
+      },
+      "mechanism_tags": [],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Yousefzadeh, EBioMedicine 2018 PMID 30279143"
+      ],
+      "summary": "A plant flavonoid and one of the most potent natural senolytics (clears aged cells), studied for brain aging.",
+      "sources": "Strawberries (richest), apples, persimmons, grapes, onions, cucumbers."
+    },
+    {
+      "id": "apigenin",
+      "name": "Apigenin",
+      "category": "polyphenol",
+      "bioactive": "apigenin (chamomile)",
+      "cid": 5280443,
+      "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O",
+      "mechanism": "GABA-A (benzodiazepine site, mild anxiolytic), MAO inhibition, anti-neuroinflammatory, neurogenesis/BDNF in models.",
+      "targets": [
+        "MAOA"
+      ],
+      "benefit": "Calming, memory in AD mice. No human cognitive RCT.",
+      "dose": {
+        "min": 50,
+        "max": 100,
+        "typical": 50,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "food-derived, low toxicity; CYP interaction plausible"
+        ]
+      },
+      "mechanism_tags": [
+        "sedative",
+        "maoi-weak"
+      ],
+      "evidence_grade": "D",
+      "dockable": true,
+      "citations": [
+        "Jang, J Neuroinflammation 2008 PMID 18799004"
+      ],
+      "summary": "The gentle relaxant in chamomile tea — it nudges the same GABA receptors as anti-anxiety meds, far more mildly.",
+      "sources": "Chamomile, parsley, celery, and many herbs."
+    },
+    {
+      "id": "epicatechin",
+      "name": "Epicatechin (cocoa flavanol)",
+      "category": "polyphenol",
+      "bioactive": "(-)-epicatechin",
+      "cid": 72276,
+      "smiles": "C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O",
+      "mechanism": "eNOS/NO -> cerebral perfusion; dentate gyrus function; BDNF.",
+      "targets": [],
+      "benefit": "Memory (hippocampal/dentate), processing speed. Mixed: positive Brickman, null COSMOS subcohort.",
+      "dose": {
+        "min": 80,
+        "max": 138,
+        "typical": 100,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "excellent safety (food)"
+        ]
+      },
+      "mechanism_tags": [
+        "antioxidant"
+      ],
+      "evidence_grade": "B",
+      "dockable": true,
+      "citations": [
+        "Brickman, Nat Neurosci 2014 PMID 25344629"
+      ],
+      "summary": "The flavanol in dark chocolate linked to better blood flow and memory (the dentate gyrus, a memory hub).",
+      "sources": "Cocoa and dark chocolate, green tea, apples, grapes."
+    },
+    {
+      "id": "spermidine",
+      "name": "Spermidine",
+      "category": "polyphenol",
+      "bioactive": "spermidine (polyamine)",
+      "cid": 1102,
+      "smiles": "C(CCNCCCN)CN",
+      "mechanism": "Autophagy inducer (EP300/eIF5A-hypusine, TFEB), mitophagy, anti-inflammatory; proteostasis.",
+      "targets": [],
+      "benefit": "Memory preservation in aging. Pilot positive but phase-IIb SmartAge RCT was null.",
+      "dose": {
+        "min": 1,
+        "max": 6,
+        "typical": 3,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "food-derived, well tolerated"
+        ]
+      },
+      "mechanism_tags": [
+        "mitophagy"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "Wirth 2018 PMID 30388439",
+        "SmartAge null PMID 35639812"
+      ],
+      "summary": "A natural compound (first found in semen, hence the name) that triggers autophagy — cellular recycling tied to longevity.",
+      "sources": "Wheat germ (richest), aged cheese, soybeans (natto), mushrooms, peas."
+    },
+    {
+      "id": "vinpocetine",
+      "name": "Vinpocetine",
+      "category": "herb",
+      "bioactive": "vinpocetine (semi-synthetic from vincamine)",
+      "cid": 443955,
+      "smiles": "CCC12CCCN3C1C4=C(CC3)C5=CC=CC=C5N4C(=C2)C(=O)OCC",
+      "mechanism": "PDE1 inhibition, Na+ channel block, Ca2+ channel modulation, TSPO.",
+      "targets": [],
+      "benefit": "Cerebral blood flow/cognition (C-D, inconclusive).",
+      "dose": {
+        "min": 5,
+        "max": 30,
+        "typical": 15,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rat ~503 mg/kg oral",
+        "unit": "mg/day",
+        "flags": [
+          "FDA EMBRYOTOXIC warning - avoid in pregnancy & childbearing age",
+          "bleeding interaction",
+          "NOT a legal US dietary-supplement ingredient"
+        ]
+      },
+      "mechanism_tags": [
+        "anticoagulant"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "FDA 2019 safety communication",
+        "Szatmari, Cochrane 2003 PMID 12535455"
+      ],
+      "summary": "A lab-modified derivative of a periwinkle compound, used for blood flow and cognition. Note: banned as a US supplement and unsafe in pregnancy.",
+      "sources": "Semi-synthetic, derived from vincamine in the lesser periwinkle plant (Vinca minor)."
+    },
+    {
+      "id": "ganoderic-acid",
+      "name": "Reishi (ganoderic acid A)",
+      "category": "fungi",
+      "bioactive": "ganoderic acid A",
+      "cid": 471002,
+      "smiles": "CC(CC(=O)CC(C)C(=O)O)C1CC(C2(C1(CC(=O)C3=C2C(CC4C3(CCC(=O)C4(C)C)C)O)C)C)O",
+      "mechanism": "Lanostane triterpenoid; anti-inflammatory; reported AChE inhibition, Nrf2/antioxidant, anti-amyloid (preclinical).",
+      "targets": [
+        "ACHE"
+      ],
+      "benefit": "Memory, neuroprotection (AD models). Triterpene-specific human cognition data absent.",
+      "dose": {
+        "min": 100,
+        "max": 1000,
+        "typical": 500,
+        "unit": "mg extract"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "NOT FOUND (pure acid)",
+        "unit": "mg/day",
+        "flags": [
+          "reishi: rare hepatotoxicity case reports",
+          "theoretical additive bleeding with anticoagulants"
+        ]
+      },
+      "mechanism_tags": [
+        "anticoagulant"
+      ],
+      "evidence_grade": "D",
+      "dockable": true,
+      "citations": [
+        "Reishi/AD review S0753332224001033"
+      ],
+      "summary": "One of the bitter triterpene compounds in reishi, the 'mushroom of immortality' of Chinese medicine.",
+      "sources": "The reishi mushroom (Ganoderma lucidum / lingzhi), grown on hardwood."
+    },
+    {
+      "id": "betulinic-acid",
+      "name": "Chaga (betulinic acid)",
+      "category": "fungi",
+      "bioactive": "betulinic acid",
+      "cid": 64971,
+      "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C(=O)O",
+      "mechanism": "Lupane triterpenoid; anti-inflammatory (NF-kB down), antioxidant, some neuroprotective signaling (preclinical).",
+      "targets": [],
+      "benefit": "Neuroprotection (preclinical). No human cognition data.",
+      "dose": {
+        "min": 100,
+        "max": 1000,
+        "typical": 500,
+        "unit": "mg extract"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "mouse >2000 mg/kg oral",
+        "unit": "mg/day",
+        "flags": [
+          "chaga: high oxalate -> kidney-stone/nephropathy risk; avoid in renal impairment"
+        ]
+      },
+      "mechanism_tags": [],
+      "evidence_grade": "D",
+      "dockable": true,
+      "citations": [
+        "Saikia, Future J Pharm Sci 2021 doi 10.1186/s43094-020-00173-4"
+      ],
+      "summary": "A triterpene found in birch bark and chaga mushroom with anti-inflammatory and neuroprotective signaling.",
+      "sources": "Chaga mushroom, white birch bark, rosemary, many plants."
+    },
+    {
+      "id": "vitamin-c",
+      "name": "Vitamin C (ascorbic acid)",
+      "category": "vitamin",
+      "bioactive": "L-ascorbic acid",
+      "cid": 54670067,
+      "smiles": "C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O",
+      "mechanism": "Cofactor for dopamine beta-hydroxylase (dopamine->NE); aqueous antioxidant; recycles vitamin E; high brain/CSF via SVCT2.",
+      "targets": [],
+      "benefit": "Fixes deficiency (scurvy neuro/mood symptoms). Enhancement in replete unproven.",
+      "dose": {
+        "min": 75,
+        "max": 1000,
+        "typical": 500,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": 2000,
+        "ul_efsa": null,
+        "unit": "mg/day",
+        "flags": [
+          "GI/osmotic diarrhea at high dose",
+          "oxalate kidney stones in predisposed",
+          "caution in hemochromatosis/G6PD"
+        ]
+      },
+      "mechanism_tags": [
+        "antioxidant"
+      ],
+      "evidence_grade": "C",
+      "dockable": true,
+      "citations": [
+        "NIH ODS Vitamin C 2021"
+      ],
+      "summary": "The classic immune-and-antioxidant vitamin; in the brain it's a cofactor for making noradrenaline and is concentrated heavily in neurons.",
+      "sources": "Citrus, bell peppers, strawberries, broccoli, kiwi, rosehips."
+    },
+    {
+      "id": "thiamine",
+      "name": "Vitamin B1 (thiamine)",
+      "category": "vitamin",
+      "bioactive": "thiamine (benfotiamine for lipid solubility)",
+      "cid": 1130,
+      "smiles": "CC1=C(SC=[N+]1CC2=CN=C(N=C2N)C)CCO",
+      "mechanism": "Cofactor (as TPP) for pyruvate/alpha-ketoglutarate dehydrogenases & transketolase -> neuronal glucose oxidation/ATP; supports acetylcholine synthesis.",
+      "targets": [],
+      "benefit": "Fixes deficiency (Wernicke-Korsakoff). No enhancement in replete.",
+      "dose": {
+        "min": 1.2,
+        "max": 100,
+        "typical": 50,
+        "unit": "mg"
+      },
+      "safety": {
+        "ul_us": null,
+        "ul_efsa": null,
+        "ld50": "rat ~3-15 g/kg oral",
+        "unit": "mg/day",
+        "flags": [
+          "essentially non-toxic orally",
+          "rare anaphylaxis with IV"
+        ]
+      },
+      "mechanism_tags": [
+        "cofactor"
+      ],
+      "evidence_grade": "A",
+      "dockable": true,
+      "citations": [
+        "NIH ODS Thiamin 2023"
+      ],
+      "summary": "Vitamin B1, essential for turning food into brain energy; severe deficiency (e.g. in alcoholism) causes serious memory damage.",
+      "sources": "Whole grains, pork, legumes, seeds, nuts, fortified cereals."
+    }
+  ]
+}

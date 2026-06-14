@@ -1,0 +1,16 @@
+# BrainBuilder backend
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+
+# cheminformatics
+rdkit>=2023.9
+
+# real molecular-docking pipeline (ligand + receptor prep for AutoDock Vina)
+meeko>=0.7
+gemmi>=0.6
+prody>=2.4
+
+# The AutoDock Vina engine itself is a binary downloaded by setup.bat
+# (github.com/ccsb-scripps/AutoDock-Vina). For GPU docking, install Uni-Dock
+# or Vina-GPU on PATH and the backend will use it automatically.

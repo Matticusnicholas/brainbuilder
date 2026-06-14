@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #06070d;
+  --panel: #11131f;
+  --border: #232838;
+  --text: #e8ebf5;
+  --muted: #8b93ab;
+  --brand: #7c5cff;
+  --brand-2: #36d0ff;
+  --green: #2ee6a6;
+  --yellow: #ffcb47;
+  --red: #ff5470;
+  --background: var(--bg);
+  --foreground: var(--text);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand2: var(--brand-2);
+  --color-green: var(--green);
+  --color-yellow: var(--yellow);
+  --color-red: var(--red);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  background-image:
+    radial-gradient(900px 500px at 12% -10%, rgba(124, 92, 255, 0.18), transparent 60%),
+    radial-gradient(800px 500px at 100% 0%, rgba(54, 208, 255, 0.12), transparent 55%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.012));
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, var(--brand-2), var(--brand) 60%, #c9a9ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.mono { font-family: var(--font-geist-mono), ui-monospace, monospace; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #20243a; border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+.card-hover { transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
+.card-hover:hover { transform: translateY(-2px); border-color: #3a3f5a; box-shadow: 0 12px 40px -18px rgba(124,92,255,0.6); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+  padding: 9px 16px; border-radius: 10px; font-weight: 600; font-size: 14px;
+  border: 1px solid var(--border); background: var(--panel); color: var(--text);
+  transition: all .15s ease;
+}
+.btn:hover { border-color: #3a3f5a; background: #161929; }
+.btn-brand {
+  background: linear-gradient(90deg, var(--brand), #6b4cff);
+  border-color: transparent; color: white;
+  box-shadow: 0 8px 30px -10px rgba(124,92,255,0.7);
+}
+.btn-brand:hover { filter: brightness(1.08); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }

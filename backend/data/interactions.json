@@ -1,0 +1,85 @@
+{
+  "_meta": {
+    "description": "Interaction-rule definitions for the safety engine. A rule fires when >=min_count compounds in a stack carry the listed mechanism tag(s). Severity RED hard-caps the stack's safety score to 0. These encode the toxicology framework from the research sweep.",
+    "tag_source": "compounds.json -> compound.mechanism_tags"
+  },
+  "rules": [
+    {
+      "id": "serotonin-syndrome",
+      "tags": ["serotonergic"],
+      "min_count": 2,
+      "severity": "red",
+      "title": "Serotonin syndrome risk",
+      "detail": "Two or more serotonergic agents (5-HTP, L-tryptophan, SAM-e, saffron) combined - risk of potentially fatal serotonin syndrome. Also never combine with prescription SSRIs/SNRIs/MAOIs/triptans/tramadol."
+    },
+    {
+      "id": "serotonergic-plus-maoi",
+      "tags": ["serotonergic", "maoi-weak"],
+      "min_count": 2,
+      "match": "cross",
+      "severity": "red",
+      "title": "Serotonergic + MAO-inhibitor",
+      "detail": "A serotonergic agent stacked with an MAO-inhibiting compound (rhodiola, saffron, berberine) raises serotonin-syndrome and hypertensive risk."
+    },
+    {
+      "id": "maoi-catecholamine",
+      "tags": ["maoi-interacting", "catecholaminergic"],
+      "min_count": 2,
+      "match": "cross",
+      "severity": "red",
+      "title": "MAOI + catecholamine precursor -> hypertensive crisis",
+      "detail": "Mucuna/L-DOPA or tyrosine with an MAO inhibitor can trigger a hypertensive crisis."
+    },
+    {
+      "id": "cholinergic-excess",
+      "tags": ["cholinergic"],
+      "min_count": 2,
+      "severity": "yellow",
+      "title": "Cholinergic stacking",
+      "detail": "Multiple cholinergics (alpha-GPC, citicoline, ALCAR, bacopa, huperzine A) can cause cholinergic excess (nausea, bradycardia, cramps). RED if a prescription AChE-inhibitor is also taken."
+    },
+    {
+      "id": "anticoagulant-stacking",
+      "tags": ["anticoagulant", "anticoagulant-mild"],
+      "min_count": 2,
+      "severity": "yellow",
+      "title": "Additive bleeding risk",
+      "detail": "Ginkgo, ginseng, high-dose fish oil, vitamin E, curcumin and ALCAR can additively increase bleeding risk. RED with any prescription blood thinner."
+    },
+    {
+      "id": "sedation-stacking",
+      "tags": ["sedative", "sedative-mild"],
+      "min_count": 2,
+      "severity": "yellow",
+      "title": "Additive sedation",
+      "detail": "Multiple GABAergic/sedating agents (ashwagandha, honokiol, L-theanine, high-dose magnesium) can cause additive CNS depression."
+    },
+    {
+      "id": "cyp450-load",
+      "tags": ["cyp-inhibitor"],
+      "min_count": 2,
+      "severity": "yellow",
+      "title": "CYP450 inhibition load",
+      "detail": "Stacking multiple CYP-inhibiting polyphenols (curcumin, resveratrol, EGCG, berberine, bacopa) can unpredictably raise levels of co-administered medications metabolized by CYP3A4/2D6/2C9."
+    },
+    {
+      "id": "hepatotoxic-load",
+      "tags": ["hepatotoxic"],
+      "min_count": 2,
+      "severity": "yellow",
+      "title": "Additive hepatotoxicity",
+      "detail": "Combining agents with hepatotoxicity signals (ashwagandha, high-dose EGCG) increases liver-injury risk."
+    },
+    {
+      "id": "narrow-ti",
+      "tags": ["narrow-ti"],
+      "min_count": 1,
+      "severity": "yellow",
+      "title": "Narrow therapeutic window ingredient",
+      "detail": "Lithium and selenium have narrow safety margins; dose precisely and never exceed the UL. Lithium should be treated as a drug."
+    }
+  ],
+  "global_caps": [
+    {"id": "caffeine-total", "field": "caffeine_mg", "max": 400, "unit": "mg/day", "severity": "red", "detail": "Total caffeine across the stack must stay <=400 mg/day (EFSA)."}
+  ]
+}
